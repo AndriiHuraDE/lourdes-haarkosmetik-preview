@@ -14,6 +14,7 @@
   document.querySelectorAll('.ready-mobile nav a').forEach(a=>a.addEventListener('click',()=>a.closest('details').open=false));
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   document.querySelectorAll('[data-photo-grid]').forEach(grid=>{
+    if(grid.closest('.photo-home'))return;
     const cards=[...grid.querySelectorAll('.photo-card')];
     function animate(change){
       const before=cards.map(c=>c.getBoundingClientRect());
@@ -32,6 +33,12 @@
       const photos=JSON.parse(card.dataset.photos);
       let index=Number(card.dataset.index);
       const open=card.querySelector('.photo-open'), controls=card.querySelector('.photo-controls');
+      const hint=card.querySelector('.photo-hint');
+      if(hint){
+        hint.remove();
+        open.insertAdjacentHTML('beforeend','<span class="photo-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6m-3-3h6"/></svg></span>');
+        open.setAttribute('aria-label','Foto vergrößern: '+card.querySelector('.photo-caption strong').textContent);
+      }
       const image=card.querySelector('img'), count=card.querySelector('.photo-count'), dots=card.querySelector('.photo-dots');
       const buttons=photos.map((_,i)=>{
         const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Foto '+(i+1));dots.append(b);
