@@ -1,0 +1,11 @@
+.picker-fields{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.3fr);gap:14px}
+.picker-fields label{display:flex;flex-direction:column;gap:7px;min-width:0;font:600 15px system-ui;color:#561d12}
+.select-shell{display:block;position:relative;min-width:0}
+.select-shell select{appearance:none;display:block;width:100%;min-width:0;min-height:48px;padding:10px 34px 10px 12px;border:1px solid #b68b76;border-radius:7px;background:#fef8eb;color:#561d12;font:400 15px system-ui;cursor:pointer;text-overflow:ellipsis}
+.select-shell::after{content:"";position:absolute;right:15px;top:17px;width:9px;height:9px;border-right:2px solid #775447;border-bottom:2px solid #775447;transform:rotate(45deg);pointer-events:none}
+.price-result{display:flex;align-items:baseline;gap:8px 14px;flex-wrap:wrap;margin:20px 0 8px;padding:14px 16px;border-radius:8px;background:#f6ece1;color:#561d12}
+.price-result>span{font:500 14px system-ui}
+.result-price{font:600 21px system-ui;color:#8f2d20}
+.result-detail{flex-basis:100%;font:13px/1.5 system-ui;color:#65483b}
+.picker-v6 .picker-note{margin-top:0}
+@media(max-width:600px){.picker-fields{grid-template-columns:1fr;gap:12px}.price-result{margin-top:14px}}

@@ -1,0 +1,50 @@
+.ready-header{border-bottom:1px solid #fff;box-shadow:0 2px 12px #32120c20}
+.ready-nav{min-height:68px;padding-top:8px;padding-bottom:8px}
+.ready-brand img{height:44px}
+.ready-desktop a[aria-current]{color:#fff;border-bottom-color:#fff}
+html{scroll-padding-top:85px}
+.photo-home{padding:clamp(48px,7vw,100px) 0;background:#fef8eb}
+.photo-home h2{font:400 clamp(36px,5vw,68px)/1.12 Georgia,serif;color:#561d12;margin:0 0 12px}
+.photo-home>div>p:not(.ready-eyebrow){margin:0 0 24px}
+.photo-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:start;position:relative}
+.photo-card{min-width:0;border:1px solid #d6bfb0;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 3px 12px #561d120e;transform-origin:top left}
+.photo-card.is-open{grid-column:span 2;box-shadow:0 8px 26px #561d1225;border-color:#ad7764}
+.photo-open{display:block;width:100%;padding:0;text-align:left;border:0;background:transparent;color:#561d12;cursor:pointer}
+.photo-image{display:block;overflow:hidden;background:#e8d8cb}
+.photo-image img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;transition:filter .2s}
+.photo-open:hover img{filter:brightness(.93)}
+.is-open .photo-image img{aspect-ratio:16/10;object-fit:contain;background:#2c1713}
+.photo-caption{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:12px 14px 2px;font:16px system-ui}
+.photo-count{font:12px system-ui;color:#775447;white-space:nowrap}
+.photo-hint{display:block;padding:0 14px 12px;font:12px system-ui;color:#775447}
+.is-open .photo-hint{display:none}
+.photo-controls{display:flex;justify-content:center;align-items:center;gap:9px;padding:7px 10px 12px}
+.photo-controls[hidden]{display:none}
+.photo-controls button{border:1px solid #d6bfb0;border-radius:50%;width:36px;height:36px;background:#fef8eb;color:#561d12;cursor:pointer;font:24px/1 system-ui}
+.photo-controls button:hover{background:#f1e6da}
+.photo-controls .photo-close{margin-left:auto;font-size:21px}
+.photo-dots{display:flex;align-items:center;gap:2px}
+.photo-dots button{border:0;background:transparent;width:27px;height:32px;display:grid;place-items:center}
+.photo-dots button::after{content:"";width:9px;height:9px;border-radius:50%;background:#c9ad9b}
+.photo-dots button[aria-current=true]::after{background:#b71922;transform:scale(1.3)}
+.photo-home .ready-button{margin-top:24px}
+.ready-gallery-group{margin-bottom:48px}
+.ready-gallery-group h2{margin-bottom:16px}
+.ready-contact{background:#fef8eb;padding:clamp(48px,7vw,96px) 0}
+.contact-panel{border:1px solid #d6bfb0;background:#fff;border-radius:16px;padding:clamp(24px,4vw,48px);display:flex;align-items:center;justify-content:space-between;gap:24px}
+.contact-panel h2{font:400 clamp(34px,4vw,58px)/1.12 Georgia,serif;color:#561d12;margin:0 0 12px}
+.contact-panel p{margin:0}
+.contact-panel .ready-eyebrow{margin-bottom:10px}
+.contact-actions{display:flex;gap:10px;flex-wrap:wrap}
+.contact-actions a{display:inline-flex;align-items:center;gap:10px;padding:13px 18px;border:1px solid #561d12;border-radius:6px;color:#561d12;text-decoration:none;font:600 15px system-ui}
+.contact-actions a:first-child{background:#561d12;color:#fff}
+.ready-footer{background:#561d12;color:#fff;border-top:1px solid #fff;padding:30px 0}
+.ready-footer .footer-brand,.ready-footer nav{display:flex;gap:10px;flex-wrap:wrap}
+.ready-footer .footer-brand{flex-direction:column;gap:4px}
+.ready-footer .footer-brand span{color:#f9cbc3}
+.ready-footer nav{align-items:center;gap:18px}
+.ready-location{padding-bottom:clamp(36px,5vw,72px)}
+.ready-local-map{display:block;width:100%;height:auto;aspect-ratio:900/480;object-fit:cover}
+@media(max-width:850px){.photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.contact-panel{align-items:flex-start;flex-direction:column}}
+@media(max-width:480px){.photo-grid{gap:9px}.photo-caption{font-size:14px;padding:9px 8px 2px}.photo-hint{padding:0 8px 9px}.photo-card.is-open{grid-column:span 2}.photo-controls{gap:4px}.ready-nav{min-height:58px}.ready-brand img{height:38px}}
+@media(prefers-reduced-motion:reduce){.photo-image img{transition:none}}
