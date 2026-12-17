@@ -59,8 +59,8 @@
         const value=!card.classList.contains('is-open');
         cards.forEach(c=>setOpen(c,c===card&&value));
       }));
-      card.querySelector('.photo-prev').addEventListener('click',()=>show(index-1));
-      card.querySelector('.photo-next').addEventListener('click',()=>show(index+1));
+      card.querySelector('.photo-prev')?.remove();
+      card.querySelector('.photo-next')?.remove();
       card.querySelector('.photo-close').addEventListener('click',()=>{animate(()=>setOpen(card,false));open.focus({preventScroll:true});});
       card.addEventListener('keydown',e=>{
         if(!card.classList.contains('is-open'))return;
